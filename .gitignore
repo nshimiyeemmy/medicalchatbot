@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+
+# Python Bytecode
+*.pyc
+
+# Logs
+*.log
+
+# Model Files
+*.pt
+*.safetensors
