@@ -1,15 +1,4 @@
-# Virtual Environment
-.venv/
-
-# Python Cache
+venv/
 __pycache__/
-
-# Python Bytecode
 *.pyc
-
-# Logs
-*.log
-
-# Model Files
-*.pt
-*.safetensors
+.env
