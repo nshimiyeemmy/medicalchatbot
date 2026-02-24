@@ -32,4 +32,4 @@ demo = gr.Interface(
     description="Ask medical questions and get answers from a fine-tuned LLM."
 )
 
-demo.launch()
+demo.launch(share=True)
