@@ -36,56 +36,6 @@ custom_css = """
     box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4) !important;
     min-height: 100vh;
 }
-
-@media (prefers-color-scheme: dark) {
-    .main-container {
-        background: #181a1b;
-    }
-    .content-box {
-        background: #23272f;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
-    }
-    .header-text {
-        color: #e0e0e0;
-    }
-    .input-section {
-        background: #23272f;
-        border-left: 4px solid #667eea;
-    }
-    .input-section textarea {
-        background: #23272f;
-        color: #e0e0e0;
-        border: 2px solid #444;
-    }
-    .output-section {
-        background: #23272f;
-        border-left: 4px solid #764ba2;
-    }
-    .output-section textarea {
-        background: #23272f;
-        color: #e0e0e0;
-        border: 2px solid #444;
-    }
-    .info-box {
-        background: #222b3a;
-        color: #90caf9;
-        border-left: 4px solid #2196F3;
-    }
-    .disclaimer {
-        background: #2d2d2d;
-        color: #ffb74d;
-        border-left: 4px solid #ff9800;
-    }
-    .submit-button {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
-        color: #fff !important;
-    }
-    .footer {
-        color: #e0e0e0 !important;
-    }
-}
-}
-
 .content-box {
     background: white;
     padding: 30px;
