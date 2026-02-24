@@ -1,12 +1,6 @@
 ---
-title: Content
-emoji: 🏆
-colorFrom: pink
-colorTo: purple
-sdk: gradio
-sdk_version: 6.6.0
+title: content
 app_file: app.py
-pinned: false
+sdk: gradio
+sdk_version: 5.50.0
 ---
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
